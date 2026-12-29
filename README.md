@@ -8,6 +8,13 @@
 - **Жанр:** окружение / environment art
 - **Что внутри:** скульпт и покраска ландшафта, вода, деревья и кусты
 
+## Ассеты
+- Megaplants: Narrow Leaved Pepperwort
+- Megaplants: Arroyo Willow
+- Megaplants: Cottonwood
+- Megaplants: European Ash
+- Free Shrubs Pack (Ultra Realistic Wind)
+
 ## Скриншоты
 
 Скриншоты лежат в папке `Docs/`:
