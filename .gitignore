@@ -1,0 +1,34 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+Packaged/
+Plugins/**/Binaries/
+*.opensdf
+*.sdf
+*.sln
+*.suo
+*.pdb
+*.obj
+*.xcodeproj
+*.xcworkspace
+
+# Visual Studio
+.vs/
+.vscode/
+
+# IDE
+.idea/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Crash logs
+Crashes/
+*.zip
+CachedAssetRegistry*.bin
+Content/YellowMaiSample/
